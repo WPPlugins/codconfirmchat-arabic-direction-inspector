@@ -1,0 +1,163 @@
+# Copyright (C) 2026 Mo Abdo
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-28T21:55:57+00:00\n"
+"Project-Id-Version: CodConfirmChat Arabic Direction Inspector 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/codconfirmchat-arabic-direction-inspector\n"
+"X-Domain: codconfirmchat-arabic-direction-inspector\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: codconfirmchat-arabic-direction-inspector.php:3
+msgid "CodConfirmChat Arabic Direction Inspector"
+msgstr ""
+
+#. Description of the plugin
+#: codconfirmchat-arabic-direction-inspector.php:4
+msgid "Finds the Arabic and right-to-left defects on your own site's pages: text that reorders, numbers in the wrong digits, Latin words inside Arabic sentences, and containers forced left to right."
+msgstr ""
+
+#. Author of the plugin
+#: codconfirmchat-arabic-direction-inspector.php:8
+msgid "Mo Abdo"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:39
+#: includes/class-codrtldoc-admin.php:40
+#: includes/class-codrtldoc-admin.php:91
+msgid "Arabic Direction Inspector"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:54
+msgid "You are not allowed to run this scan."
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:76
+msgid "The extra address was skipped: only pages on this site can be scanned."
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:81
+msgid "Pick at least one page to scan."
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:93
+msgid "Reads pages on this site and reports the Arabic and right-to-left problems that make text reorder on screen. Nothing is changed: this only reports."
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:103
+msgid "Pages to scan"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:114
+msgid "Another page on this site"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:119
+msgid "Run the scan"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:123
+msgid "Result"
+msgstr ""
+
+#. translators: 1: number of pages read, 2: number of warnings, 3: number of notices.
+#: includes/class-codrtldoc-admin.php:128
+#, php-format
+msgid "Pages read: %1$d. Warnings: %2$d. Notices: %3$d."
+msgstr ""
+
+#. translators: %d: number of pages that could not be read.
+#: includes/class-codrtldoc-admin.php:141
+#, php-format
+msgid "Pages not read: %d. Each is listed below with the reason."
+msgstr ""
+
+#. translators: 1: HTTP response code, 2: reason.
+#: includes/class-codrtldoc-admin.php:195
+#, php-format
+msgid "Could not read this page (code %1$d). %2$s"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:202
+msgid "No Arabic or direction problems found on this page."
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:207
+msgid "Level"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:208
+msgid "What is wrong"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:209
+msgid "Where"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:215
+msgid "Warning"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:215
+msgid "Notice"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:235
+msgid "Home page"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:237
+msgid "Shop page"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:239
+msgid "Newest product"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:241
+msgid "Cart"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:243
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-codrtldoc-admin.php:245
+msgid "Your own address"
+msgstr ""
+
+#: includes/class-codrtldoc-scan.php:120
+msgid "Skipped: not an address on this site."
+msgstr ""
+
+#. translators: %s: page address.
+#: includes/class-codrtldoc-scanner.php:113
+msgid "The html element has no dir attribute, so the browser guesses the direction. Set dir=\"rtl\" on an Arabic site."
+msgstr ""
+
+#: includes/class-codrtldoc-scanner.php:152
+msgid "Arabic text with numbers or Latin words and no bidi isolate. The run can jump to the wrong end of the sentence; wrap it in U+2066 and U+2069."
+msgstr ""
+
+#: includes/class-codrtldoc-scanner.php:162
+msgid "Arabic text using ASCII brackets or quotes. They mirror or sit on the wrong side in RTL; use the Arabic forms or isolates."
+msgstr ""
+
+#: includes/class-codrtldoc-scanner.php:223
+msgid "A container is forced to left to right inside an Arabic page. Anything Arabic inside it will read backwards."
+msgstr ""
+
+#: includes/class-codrtldoc-scanner.php:258
+msgid "A phone or number field without dir=\"ltr\". In an RTL form the digits and the plus sign can appear reversed while typing."
+msgstr ""
+
+#: includes/class-codrtldoc-scanner.php:285
+msgid "The page uses both Arabic-Indic digits and Western digits. Prices and totals should use one script throughout."
+msgstr ""
